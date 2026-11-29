@@ -44971,5 +44971,29 @@
     "bmkgEarthquakeId": "20261128153040",
     "shakeMapUrl": "https://static.bmkg.go.id/20261128153040.mmi.jpg",
     "fingerprintSha1": "6cebe783397a3bd9fe8ee7e7ebf16b211f4b586c"
+  },
+  {
+    "earthquakeAt": "2026-11-29T14:33:41.000Z",
+    "latitude": -8.55,
+    "longitude": 116.04,
+    "magnitude": 3,
+    "depthInKm": 12,
+    "locationInIndonesian": "Pusat gempa berada di darat 18 km barat laut Lombok Barat",
+    "feltOnStations": "III Kota Mataram",
+    "bmkgEarthquakeId": "20261129213341",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261129213341.mmi.jpg",
+    "fingerprintSha1": "bd65ec90e151e3bb0bcbd0dfc8b05227f89038bf"
+  },
+  {
+    "earthquakeAt": "2026-11-29T14:14:12.000Z",
+    "latitude": -8.31,
+    "longitude": 120.54,
+    "magnitude": 3.6,
+    "depthInKm": 3,
+    "locationInIndonesian": "Pusat gempa berada di darat 35 km Utara Ruteng-Manggarai",
+    "feltOnStations": "II - III Kab. Manggarai",
+    "bmkgEarthquakeId": "20261129211412",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261129211412.mmi.jpg",
+    "fingerprintSha1": "9a0fbdbe2fd7c72af63511bff5fc1853fdbe8e96"
   }
 ]
