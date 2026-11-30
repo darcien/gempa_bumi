@@ -44995,5 +44995,29 @@
     "bmkgEarthquakeId": "20261129211412",
     "shakeMapUrl": "https://static.bmkg.go.id/20261129211412.mmi.jpg",
     "fingerprintSha1": "9a0fbdbe2fd7c72af63511bff5fc1853fdbe8e96"
+  },
+  {
+    "earthquakeAt": "2026-11-29T19:39:46.000Z",
+    "latitude": -8.29,
+    "longitude": 120.58,
+    "magnitude": 4.4,
+    "depthInKm": 7,
+    "locationInIndonesian": "Pusat gempa berada di laut 38 km utara Ruteng, Manggarai",
+    "feltOnStations": "II Kab. Manggarai",
+    "bmkgEarthquakeId": "20261130023946",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261130023946.mmi.jpg",
+    "fingerprintSha1": "44b42c3f377a9affc8b6cfdc5bbc5314a577d23e"
+  },
+  {
+    "earthquakeAt": "2026-11-29T17:37:51.000Z",
+    "latitude": -8.19,
+    "longitude": 121.35,
+    "magnitude": 3.5,
+    "depthInKm": 5,
+    "locationInIndonesian": "Pusat gempa berada di laut 54 km utara Mbay, Nagekeo",
+    "feltOnStations": "II Kab. Manggarai",
+    "bmkgEarthquakeId": "20261130003751",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261130003751.mmi.jpg",
+    "fingerprintSha1": "4efcb9a17ef8d3707792aa2e6205fb97178716c3"
   }
 ]
