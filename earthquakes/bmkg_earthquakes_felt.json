@@ -45043,5 +45043,29 @@
     "bmkgEarthquakeId": "20261130083906",
     "shakeMapUrl": "https://static.bmkg.go.id/20261130083906.mmi.jpg",
     "fingerprintSha1": "3d6557dac8d420bcb7d235647e54bde83e72819e"
+  },
+  {
+    "earthquakeAt": "2026-11-30T22:18:01.000Z",
+    "latitude": -2.61,
+    "longitude": 140.99,
+    "magnitude": 4.1,
+    "depthInKm": 16,
+    "locationInIndonesian": "Pusat gempa berada di darat 33 timur Kota Jayapura",
+    "feltOnStations": "II - III Kota Jayapura",
+    "bmkgEarthquakeId": "20261201051801",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261201051801.mmi.jpg",
+    "fingerprintSha1": "1c0d92ab19598c30d7c0bd4907da8112f89c02f2"
+  },
+  {
+    "earthquakeAt": "2026-11-30T12:28:04.000Z",
+    "latitude": -5.34,
+    "longitude": 104.59,
+    "magnitude": 4.1,
+    "depthInKm": 4,
+    "locationInIndonesian": "Pusat gempa berada di darat 19 km barat laut Tanggamus",
+    "feltOnStations": "II - III Tanggamus",
+    "bmkgEarthquakeId": "20261130192804",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261130192804.mmi.jpg",
+    "fingerprintSha1": "fb91c4d31fbec3b433e24deba8d6d19367f0352d"
   }
 ]
