@@ -45067,5 +45067,17 @@
     "bmkgEarthquakeId": "20261130192804",
     "shakeMapUrl": "https://static.bmkg.go.id/20261130192804.mmi.jpg",
     "fingerprintSha1": "fb91c4d31fbec3b433e24deba8d6d19367f0352d"
+  },
+  {
+    "earthquakeAt": "2026-12-01T21:46:19.000Z",
+    "latitude": -8.53,
+    "longitude": 116.04,
+    "magnitude": 3.2,
+    "depthInKm": 12,
+    "locationInIndonesian": "Pusat gempa berada di laut 20 km barat laut Lombok Barat",
+    "feltOnStations": "III Kota Mataram , III Kab. Lombok Barat",
+    "bmkgEarthquakeId": "20261202044619",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261202044619.mmi.jpg",
+    "fingerprintSha1": "6f47e2004f939c8a1766f02b100369eb8de79db7"
   }
 ]
