@@ -45079,5 +45079,77 @@
     "bmkgEarthquakeId": "20261202044619",
     "shakeMapUrl": "https://static.bmkg.go.id/20261202044619.mmi.jpg",
     "fingerprintSha1": "6f47e2004f939c8a1766f02b100369eb8de79db7"
+  },
+  {
+    "earthquakeAt": "2026-12-03T12:03:16.000Z",
+    "latitude": -9.39,
+    "longitude": 115.2,
+    "magnitude": 4.4,
+    "depthInKm": 20,
+    "locationInIndonesian": "Pusat gempa berada di laut 66 km selatan Kuta Selatan",
+    "feltOnStations": "II Kuta, II Denpasar",
+    "bmkgEarthquakeId": "20261203190316",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261203190316.mmi.jpg",
+    "fingerprintSha1": "492c469db53091220053954d9606e64fe0676223"
+  },
+  {
+    "earthquakeAt": "2026-12-03T11:32:10.000Z",
+    "latitude": -8.37,
+    "longitude": 121.4,
+    "magnitude": 5.5,
+    "depthInKm": 10,
+    "locationInIndonesian": "Pusat gempa berada di laut 35 km Timur Laut Nagekeo",
+    "feltOnStations": "IV Kab. Ende, IV Kab. Sikka, III-IV Kab. Manggarai Timur, III-IV kab. Ngada, II Kab. Sumba Timur, III-IV Kab. Manggarai",
+    "bmkgEarthquakeId": "20261203183210",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261203183210.mmi.jpg",
+    "fingerprintSha1": "07ee3209f2513580c93f5fe3fad5a240244fc63b"
+  },
+  {
+    "earthquakeAt": "2026-12-02T22:38:56.000Z",
+    "latitude": -8.22,
+    "longitude": 120.83,
+    "magnitude": 4.1,
+    "depthInKm": 10,
+    "locationInIndonesian": "Pusat gempa berada di laut 60 km Timur Laut RUTENG-MANGGARAI",
+    "feltOnStations": "II-III Kab. Manggarai",
+    "bmkgEarthquakeId": "20261203053856",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261203053856.mmi.jpg",
+    "fingerprintSha1": "965be6e6279913755568c5dc6a5c6764d39c5583"
+  },
+  {
+    "earthquakeAt": "2026-12-02T20:20:38.000Z",
+    "latitude": -2.53,
+    "longitude": 140.63,
+    "magnitude": 3.5,
+    "depthInKm": 14,
+    "locationInIndonesian": "Pusat gempa berada di darat 8 km barat laut Kota Jayapura",
+    "feltOnStations": "II - III Kota Jayapura, II - III Kab. Jayapura",
+    "bmkgEarthquakeId": "20261203032038",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261203032038.mmi.jpg",
+    "fingerprintSha1": "f133f1df0ba4fa3a6333b9ea3226d1866899967c"
+  },
+  {
+    "earthquakeAt": "2026-12-02T19:44:45.000Z",
+    "latitude": -8.33,
+    "longitude": 121.34,
+    "magnitude": 4,
+    "depthInKm": 7,
+    "locationInIndonesian": "Pusat gempa berada di laut 39 km utara Mbay-Nagekeo",
+    "feltOnStations": "II - III Kab. Nagekeo, II Manggarai",
+    "bmkgEarthquakeId": "20261203024445",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261203024445.mmi.jpg",
+    "fingerprintSha1": "0269c57d0e43ffd640bbef2b9d758564ea842b14"
+  },
+  {
+    "earthquakeAt": "2026-12-02T13:17:44.000Z",
+    "latitude": -0.76,
+    "longitude": 99.71,
+    "magnitude": 5.5,
+    "depthInKm": 55,
+    "locationInIndonesian": "Pusat gempa berada di laut 50 km barat Pariaman",
+    "feltOnStations": "III Kota Padang, III Padang Panjang, III Bukittinggi, III Pasaman, III Bonjol, III Painan",
+    "bmkgEarthquakeId": "20261202201744",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261202201744.mmi.jpg",
+    "fingerprintSha1": "e5fc8bea07c6ea8769d6a39229f2c32739895e4d"
   }
 ]
