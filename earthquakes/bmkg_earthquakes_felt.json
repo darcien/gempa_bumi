@@ -45151,5 +45151,29 @@
     "bmkgEarthquakeId": "20261202201744",
     "shakeMapUrl": "https://static.bmkg.go.id/20261202201744.mmi.jpg",
     "fingerprintSha1": "e5fc8bea07c6ea8769d6a39229f2c32739895e4d"
+  },
+  {
+    "earthquakeAt": "2026-12-04T02:18:12.000Z",
+    "latitude": -8.52,
+    "longitude": 116.06,
+    "magnitude": 3,
+    "depthInKm": 14,
+    "locationInIndonesian": "Pusat gempa berada di laut 20 km barat laut Lombok Barat",
+    "feltOnStations": "III Mataram, II - III Kab. Lombok Barat",
+    "bmkgEarthquakeId": "20261204091812",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261204091812.mmi.jpg",
+    "fingerprintSha1": "48196294371d2a6ef211abc304696186e42724c3"
+  },
+  {
+    "earthquakeAt": "2026-12-04T01:32:59.000Z",
+    "latitude": -8.54,
+    "longitude": 116.04,
+    "magnitude": 3.2,
+    "depthInKm": 11,
+    "locationInIndonesian": "Pusat gempa berada di laut 19 km barat laut Lombok Barat",
+    "feltOnStations": "III Mataram, II - III Kab. Lombok Barat, II - III Kab. Lombok Tengah",
+    "bmkgEarthquakeId": "20261204083259",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261204083259.mmi.jpg",
+    "fingerprintSha1": "28baf3e908e32609ba38ad6178bc9d770088acc6"
   }
 ]
