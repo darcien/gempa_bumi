@@ -45175,5 +45175,29 @@
     "bmkgEarthquakeId": "20261204083259",
     "shakeMapUrl": "https://static.bmkg.go.id/20261204083259.mmi.jpg",
     "fingerprintSha1": "28baf3e908e32609ba38ad6178bc9d770088acc6"
+  },
+  {
+    "earthquakeAt": "2026-12-04T10:07:59.000Z",
+    "latitude": -4.32,
+    "longitude": 101.96,
+    "magnitude": 4.4,
+    "depthInKm": 25,
+    "locationInIndonesian": "Pusat gempa berada di laut 73 km barat Seluma",
+    "feltOnStations": "II - III Kota Bengkulu",
+    "bmkgEarthquakeId": "20261204170759",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261204170759.mmi.jpg",
+    "fingerprintSha1": "3f7113a08afd6170d8abcf17ebc87368d83526d6"
+  },
+  {
+    "earthquakeAt": "2026-12-04T10:00:59.000Z",
+    "latitude": -8.17,
+    "longitude": 120.49,
+    "magnitude": 4.1,
+    "depthInKm": 5,
+    "locationInIndonesian": "Pusat gempa berada di laut 49 km utara Ruteng, Manggarai",
+    "feltOnStations": "II-III Kab. Manggarai",
+    "bmkgEarthquakeId": "20261204170059",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261204170059.mmi.jpg",
+    "fingerprintSha1": "a7d3b33cfb0d8941d76417ef57c68a251f345949"
   }
 ]
