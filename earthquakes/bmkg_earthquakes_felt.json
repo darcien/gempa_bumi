@@ -45211,5 +45211,17 @@
     "bmkgEarthquakeId": "20261205185026",
     "shakeMapUrl": "https://static.bmkg.go.id/20261205185026.mmi.jpg",
     "fingerprintSha1": "2f745d3d2084d2c385b5e8147bc314102f10e03a"
+  },
+  {
+    "earthquakeAt": "2026-12-06T06:03:18.000Z",
+    "latitude": -6.25,
+    "longitude": 113.07,
+    "magnitude": 5.1,
+    "depthInKm": 595,
+    "locationInIndonesian": "Pusat gempa berada di laut 89 km timur laut Bangkalan",
+    "feltOnStations": "III Kab. Badung, II Kota Denpasar",
+    "bmkgEarthquakeId": "20261206130318",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261206130318.mmi.jpg",
+    "fingerprintSha1": "a6b8771e00c6c71d1eb133f5b4732d53d18c4e31"
   }
 ]
