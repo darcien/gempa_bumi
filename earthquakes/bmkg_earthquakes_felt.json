@@ -45223,5 +45223,29 @@
     "bmkgEarthquakeId": "20261206130318",
     "shakeMapUrl": "https://static.bmkg.go.id/20261206130318.mmi.jpg",
     "fingerprintSha1": "a6b8771e00c6c71d1eb133f5b4732d53d18c4e31"
+  },
+  {
+    "earthquakeAt": "2026-12-07T07:10:25.000Z",
+    "latitude": -0.16,
+    "longitude": 123.12,
+    "magnitude": 4.7,
+    "depthInKm": 95,
+    "locationInIndonesian": "Pusat gempa berada di 77 km Selatan Bone Bolango",
+    "feltOnStations": "II Kota Gorontalo, II Bone Bolango",
+    "bmkgEarthquakeId": "20261207141025",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261207141025.mmi.jpg",
+    "fingerprintSha1": "53d414460f6db693315f81bfe3b84de086f6f9ae"
+  },
+  {
+    "earthquakeAt": "2026-12-07T00:49:06.000Z",
+    "latitude": -1.05,
+    "longitude": 134.64,
+    "magnitude": 4.3,
+    "depthInKm": 11,
+    "locationInIndonesian": "Pusat gempa berada di laut 21 km Barat Daya PulauNumfor",
+    "feltOnStations": "II Kab. Biak Numfor",
+    "bmkgEarthquakeId": "20261207074906",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261207074906.mmi.jpg",
+    "fingerprintSha1": "008b2ebb89cfbcd9e2c6521cd5377c7e5c85dde5"
   }
 ]
