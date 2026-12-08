@@ -45271,5 +45271,17 @@
     "bmkgEarthquakeId": "20261207215113",
     "shakeMapUrl": "https://static.bmkg.go.id/20261207215113.mmi.jpg",
     "fingerprintSha1": "23621d3c57c5f873c4f330a5f5079e60c6cc0b6c"
+  },
+  {
+    "earthquakeAt": "2026-12-08T04:06:51.000Z",
+    "latitude": -8.32,
+    "longitude": 116.69,
+    "magnitude": 3.7,
+    "depthInKm": 11,
+    "locationInIndonesian": "Pusat gempa berada di laut 27 km barat laut Pulau Panjang",
+    "feltOnStations": "III Lombok Timur",
+    "bmkgEarthquakeId": "20261208110651",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261208110651.mmi.jpg",
+    "fingerprintSha1": "7dd8c481e40e54856ba92f5dee96d821e8d26389"
   }
 ]
