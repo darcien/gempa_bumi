@@ -45247,5 +45247,29 @@
     "bmkgEarthquakeId": "20261207074906",
     "shakeMapUrl": "https://static.bmkg.go.id/20261207074906.mmi.jpg",
     "fingerprintSha1": "008b2ebb89cfbcd9e2c6521cd5377c7e5c85dde5"
+  },
+  {
+    "earthquakeAt": "2026-12-08T01:03:46.000Z",
+    "latitude": -8.26,
+    "longitude": 116.69,
+    "magnitude": 5.3,
+    "depthInKm": 10,
+    "locationInIndonesian": "Pusat gempa berada di laut 31 km barat laut Pulau Panjang",
+    "feltOnStations": "III Kab. Lombok Utara, III Kab. Lombok Timur, III Kota Mataram, III Kab. Lombok Barat, III Kab. Sumbawa Barat, III Kab. Sumbawa, II-III Kab. Lombok Tengah, II-III Bima",
+    "bmkgEarthquakeId": "20261208080346",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261208080346.mmi.jpg",
+    "fingerprintSha1": "eac8f2488a14dff9e100ff9dd7674e847cfb1591"
+  },
+  {
+    "earthquakeAt": "2026-12-07T14:51:13.000Z",
+    "latitude": -8.22,
+    "longitude": 120.61,
+    "magnitude": 4.5,
+    "depthInKm": 7,
+    "locationInIndonesian": "Pusat gempa berada di laut 47 km utara Ruteng, Manggarai",
+    "feltOnStations": "III Kab. Manggarai",
+    "bmkgEarthquakeId": "20261207215113",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261207215113.mmi.jpg",
+    "fingerprintSha1": "23621d3c57c5f873c4f330a5f5079e60c6cc0b6c"
   }
 ]
