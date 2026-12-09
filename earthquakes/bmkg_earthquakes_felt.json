@@ -45279,9 +45279,33 @@
     "magnitude": 3.7,
     "depthInKm": 11,
     "locationInIndonesian": "Pusat gempa berada di laut 27 km barat laut Pulau Panjang",
-    "feltOnStations": "III Lombok Timur",
+    "feltOnStations": "III Lombok Timur, II Lombok Utara",
     "bmkgEarthquakeId": "20261208110651",
     "shakeMapUrl": "https://static.bmkg.go.id/20261208110651.mmi.jpg",
     "fingerprintSha1": "7dd8c481e40e54856ba92f5dee96d821e8d26389"
+  },
+  {
+    "earthquakeAt": "2026-12-08T16:27:39.000Z",
+    "latitude": -8.55,
+    "longitude": 116.04,
+    "magnitude": 2.6,
+    "depthInKm": 14,
+    "locationInIndonesian": "Pusat gempa berada di laut 18 km Barat Laut Lombok Barat",
+    "feltOnStations": "II Mataram, II Kab. Lombok Tengah",
+    "bmkgEarthquakeId": "20261208232739",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261208232739.mmi.jpg",
+    "fingerprintSha1": "200a79e8d1b9154a19b13c835f300364fd5593c4"
+  },
+  {
+    "earthquakeAt": "2026-12-08T16:16:33.000Z",
+    "latitude": -4.1,
+    "longitude": 122.67,
+    "magnitude": 2.6,
+    "depthInKm": 5,
+    "locationInIndonesian": "Pusat gempa berada di laut 23 km Tenggara Kendari",
+    "feltOnStations": "II-III Moramo",
+    "bmkgEarthquakeId": "20261208231633",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261208231633.mmi.jpg",
+    "fingerprintSha1": "0850992e3651a1cec577ba6dbf69c77a48bb02cb"
   }
 ]
