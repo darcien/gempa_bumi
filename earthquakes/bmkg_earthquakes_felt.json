@@ -45307,5 +45307,29 @@
     "bmkgEarthquakeId": "20261208231633",
     "shakeMapUrl": "https://static.bmkg.go.id/20261208231633.mmi.jpg",
     "fingerprintSha1": "0850992e3651a1cec577ba6dbf69c77a48bb02cb"
+  },
+  {
+    "earthquakeAt": "2026-12-09T18:01:21.000Z",
+    "latitude": -8.89,
+    "longitude": 111.44,
+    "magnitude": 5.3,
+    "depthInKm": 10,
+    "locationInIndonesian": "Pusat gempa berada di laut 87 km tenggara Pacitan",
+    "feltOnStations": "III Malang, II-III Pacitan, II-III Trenggalek, II Bantul, II Kulonprogo, II Nganjuk, II Ponorogo, II Tulungagung",
+    "bmkgEarthquakeId": "20261210010121",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261210010121.mmi.jpg",
+    "fingerprintSha1": "f6c6ad9c3da93f376cf74490d8f8dd654ed9899d"
+  },
+  {
+    "earthquakeAt": "2026-12-09T12:03:12.000Z",
+    "latitude": -6.2,
+    "longitude": 104.83,
+    "magnitude": 4.6,
+    "depthInKm": 8,
+    "locationInIndonesian": "Pusat gempa berada di laut 82 km Selatan Tanggamus",
+    "feltOnStations": "II Bandar Lampung, II Pesawaran",
+    "bmkgEarthquakeId": "20261209190312",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261209190312.mmi.jpg",
+    "fingerprintSha1": "d7f4e69ac94924f2b7026ed423532ab9eac5e943"
   }
 ]
