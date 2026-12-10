@@ -45331,5 +45331,53 @@
     "bmkgEarthquakeId": "20261209190312",
     "shakeMapUrl": "https://static.bmkg.go.id/20261209190312.mmi.jpg",
     "fingerprintSha1": "d7f4e69ac94924f2b7026ed423532ab9eac5e943"
+  },
+  {
+    "earthquakeAt": "2026-12-10T11:55:11.000Z",
+    "latitude": -5.35,
+    "longitude": 104.65,
+    "magnitude": 3.5,
+    "depthInKm": 2,
+    "locationInIndonesian": "Pusat gempa berada di darat 15 km Utara Tanggamus",
+    "feltOnStations": "III Tanggamus",
+    "bmkgEarthquakeId": "20261210185511",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261210185511.mmi.jpg",
+    "fingerprintSha1": "019f4a78bde64071a5617f63fed4027897a130e9"
+  },
+  {
+    "earthquakeAt": "2026-12-10T10:53:29.000Z",
+    "latitude": -8.54,
+    "longitude": 116.04,
+    "magnitude": 3.6,
+    "depthInKm": 7,
+    "locationInIndonesian": "Pusat gempa berada di laut 19 km barat laut Lombok Barat",
+    "feltOnStations": "III Kota Mataram , III Kab. Lombok Barat, II Kab. Lombok Tengah",
+    "bmkgEarthquakeId": "20261210175329",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261210175329.mmi.jpg",
+    "fingerprintSha1": "45c4ae07872131bde548c2e761226c73fcf63aa8"
+  },
+  {
+    "earthquakeAt": "2026-12-10T08:17:47.000Z",
+    "latitude": -5.34,
+    "longitude": 104.63,
+    "magnitude": 3.3,
+    "depthInKm": 5,
+    "locationInIndonesian": "Pusat gempa berada di darat 16 km utara Tanggamus",
+    "feltOnStations": "II Tanggamus",
+    "bmkgEarthquakeId": "20261210151747",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261210151747.mmi.jpg",
+    "fingerprintSha1": "2c78edac854fca22df174a00d79bd9c7d2f17e73"
+  },
+  {
+    "earthquakeAt": "2026-12-10T02:56:47.000Z",
+    "latitude": 5.3,
+    "longitude": 95.69,
+    "magnitude": 4.6,
+    "depthInKm": 12,
+    "locationInIndonesian": "Pusat gempa berada di darat 11 km timur laut Jantho, Aceh Besar",
+    "feltOnStations": "IV Banda Aceh, IV Aceh Besar, III Aceh Jaya, III Sigli, III Pidie Jaya",
+    "bmkgEarthquakeId": "20261210095647",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261210095647.mmi.jpg",
+    "fingerprintSha1": "11393d1d99baad11d83992f79a5db44b5ed26f3b"
   }
 ]
