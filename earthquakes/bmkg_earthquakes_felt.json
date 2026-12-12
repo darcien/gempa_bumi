@@ -45391,5 +45391,17 @@
     "bmkgEarthquakeId": "20261211152607",
     "shakeMapUrl": "https://static.bmkg.go.id/20261211152607.mmi.jpg",
     "fingerprintSha1": "b5bb3ec9f588d921ea280db90965c9d646f0bbfb"
+  },
+  {
+    "earthquakeAt": "2026-12-12T02:05:55.000Z",
+    "latitude": -8.18,
+    "longitude": 118.47,
+    "magnitude": 3.8,
+    "depthInKm": 10,
+    "locationInIndonesian": "Pusat gempa berada di laut 39 km utara Dompu",
+    "feltOnStations": "III Bima",
+    "bmkgEarthquakeId": "20261212090555",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261212090555.mmi.jpg",
+    "fingerprintSha1": "34de1973eeb95729f141fa48b9c9a981426fac0f"
   }
 ]
