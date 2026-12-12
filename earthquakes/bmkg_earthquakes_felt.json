@@ -45379,5 +45379,17 @@
     "bmkgEarthquakeId": "20261210095647",
     "shakeMapUrl": "https://static.bmkg.go.id/20261210095647.mmi.jpg",
     "fingerprintSha1": "11393d1d99baad11d83992f79a5db44b5ed26f3b"
+  },
+  {
+    "earthquakeAt": "2026-12-11T08:26:07.000Z",
+    "latitude": 4.72,
+    "longitude": 96.8,
+    "magnitude": 3.8,
+    "depthInKm": 3,
+    "locationInIndonesian": "Pusat gempa berada di darat 7 km barat Bener Meriah",
+    "feltOnStations": "III-IV Bener Meriah, III-IV Aceh Tengah",
+    "bmkgEarthquakeId": "20261211152607",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261211152607.mmi.jpg",
+    "fingerprintSha1": "b5bb3ec9f588d921ea280db90965c9d646f0bbfb"
   }
 ]
