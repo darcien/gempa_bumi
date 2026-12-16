@@ -45403,5 +45403,41 @@
     "bmkgEarthquakeId": "20261212090555",
     "shakeMapUrl": "https://static.bmkg.go.id/20261212090555.mmi.jpg",
     "fingerprintSha1": "34de1973eeb95729f141fa48b9c9a981426fac0f"
+  },
+  {
+    "earthquakeAt": "2026-12-16T00:47:27.000Z",
+    "latitude": -8.33,
+    "longitude": 120.39,
+    "magnitude": 3.8,
+    "depthInKm": 9,
+    "locationInIndonesian": "Pusat gempa berada di laut 33 km utara Ruteng Manggarai NTT",
+    "feltOnStations": "III Kab. Manggarai",
+    "bmkgEarthquakeId": "20261216074727",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261216074727.mmi.jpg",
+    "fingerprintSha1": "37898eeba321f82d75e16665926fbc964e1e5311"
+  },
+  {
+    "earthquakeAt": "2026-12-15T11:51:58.000Z",
+    "latitude": -0.95,
+    "longitude": 120.34,
+    "magnitude": 3,
+    "depthInKm": 5,
+    "locationInIndonesian": "Pusat gempa berada di laut 68 km Barat Laut Poso",
+    "feltOnStations": "II-III Parigi",
+    "bmkgEarthquakeId": "20261215185158",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261215185158.mmi.jpg",
+    "fingerprintSha1": "ffbd5e3ce05cdcc8953e3964e96689cb001ee65e"
+  },
+  {
+    "earthquakeAt": "2026-12-15T11:17:09.000Z",
+    "latitude": -0.96,
+    "longitude": 120.33,
+    "magnitude": 3.2,
+    "depthInKm": 11,
+    "locationInIndonesian": "Pusat gempa berada di darat 67 km barat laut Poso",
+    "feltOnStations": "II-III Parigi",
+    "bmkgEarthquakeId": "20261215181709",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261215181709.mmi.jpg",
+    "fingerprintSha1": "104d27547c91934242ec3ce4163ff84cde0ffd3b"
   }
 ]
