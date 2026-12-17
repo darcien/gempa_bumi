@@ -45439,5 +45439,17 @@
     "bmkgEarthquakeId": "20261215181709",
     "shakeMapUrl": "https://static.bmkg.go.id/20261215181709.mmi.jpg",
     "fingerprintSha1": "104d27547c91934242ec3ce4163ff84cde0ffd3b"
+  },
+  {
+    "earthquakeAt": "2026-12-17T02:48:19.000Z",
+    "latitude": -4.07,
+    "longitude": 121.81,
+    "magnitude": 2.8,
+    "depthInKm": 10,
+    "locationInIndonesian": "Pusat gempa berada di darat 9 km Barat Daya Kolaka Timur",
+    "feltOnStations": "II - III Kolaka Timur",
+    "bmkgEarthquakeId": "20261217094819",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261217094819.mmi.jpg",
+    "fingerprintSha1": "286f40897a5980276ce330b87d325c796883291b"
   }
 ]
