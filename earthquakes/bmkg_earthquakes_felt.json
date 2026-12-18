@@ -45451,5 +45451,29 @@
     "bmkgEarthquakeId": "20261217094819",
     "shakeMapUrl": "https://static.bmkg.go.id/20261217094819.mmi.jpg",
     "fingerprintSha1": "286f40897a5980276ce330b87d325c796883291b"
+  },
+  {
+    "earthquakeAt": "2026-12-18T07:06:49.000Z",
+    "latitude": -9.74,
+    "longitude": 121.39,
+    "magnitude": 6.8,
+    "depthInKm": 98,
+    "locationInIndonesian": "Pusat gempa berada di laut 103 km barat laut Saburaijua",
+    "feltOnStations": "IV-V Saburaijua, IV Kab. Sumba Timur, III-IV Kab. Bima, III-IV Kota Bima, III-IV Kab. Sumbawa, III-IV Kab. Sumbawa Barat, III-IV Kab. Lombok Timur, III-IV Kab. Lombok Utara, III-IV Kota Mataram, III-IV Kab. Lombok Tengah, III-IV Kab. Ende, III Kab. Manggarai Barat, III Kab. Manggarai, III Kab. Sikka, III Kab. Rote, III Kab. Lembata, III Kab. Kupang, III Kota Kupang, II-III Kab. Sumba Barat Daya, II-III Denpasar, II Kab. Timor Tengah Selatan",
+    "bmkgEarthquakeId": "20261218140649",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261218140649.mmi.jpg",
+    "fingerprintSha1": "5ad400d37a2dbad956a3910abb6187b2f8b50197"
+  },
+  {
+    "earthquakeAt": "2026-12-18T04:31:14.000Z",
+    "latitude": -0.48,
+    "longitude": 100.45,
+    "magnitude": 3.3,
+    "depthInKm": 5,
+    "locationInIndonesian": "Pusat gempa berada di darat 7 km timur Padang Panjang",
+    "feltOnStations": "II - III Padang Panjang, II - III Tanah Datar",
+    "bmkgEarthquakeId": "20261218113114",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261218113114.mmi.jpg",
+    "fingerprintSha1": "495ac79e8553f493af2edb2a1eeb5d81090b5041"
   }
 ]
