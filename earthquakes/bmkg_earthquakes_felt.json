@@ -45475,5 +45475,17 @@
     "bmkgEarthquakeId": "20261218113114",
     "shakeMapUrl": "https://static.bmkg.go.id/20261218113114.mmi.jpg",
     "fingerprintSha1": "495ac79e8553f493af2edb2a1eeb5d81090b5041"
+  },
+  {
+    "earthquakeAt": "2026-12-18T11:39:42.000Z",
+    "latitude": -8.05,
+    "longitude": 110.41,
+    "magnitude": 3.1,
+    "depthInKm": 11,
+    "locationInIndonesian": "Pusat gempa berada di darat 18 km selatan Bantul",
+    "feltOnStations": "II Pacitan",
+    "bmkgEarthquakeId": "20261218183942",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261218183942.mmi.jpg",
+    "fingerprintSha1": "14c7f5affa01bec16c4c9a6c344e6c5e5720f3fb"
   }
 ]
