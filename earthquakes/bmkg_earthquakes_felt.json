@@ -45487,5 +45487,17 @@
     "bmkgEarthquakeId": "20261218183942",
     "shakeMapUrl": "https://static.bmkg.go.id/20261218183942.mmi.jpg",
     "fingerprintSha1": "14c7f5affa01bec16c4c9a6c344e6c5e5720f3fb"
+  },
+  {
+    "earthquakeAt": "2026-12-19T06:03:03.000Z",
+    "latitude": -4.92,
+    "longitude": 130.44,
+    "magnitude": 5.9,
+    "depthInKm": 15,
+    "locationInIndonesian": "Pusat gempa berada di laut 201 km barat daya Seram Bagian Timur",
+    "feltOnStations": "II-III Banda",
+    "bmkgEarthquakeId": "20261219130303",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261219130303.mmi.jpg",
+    "fingerprintSha1": "cb79de8728153cc9ab6cb92fa65b03c21d952773"
   }
 ]
