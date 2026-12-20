@@ -45499,5 +45499,17 @@
     "bmkgEarthquakeId": "20261219130303",
     "shakeMapUrl": "https://static.bmkg.go.id/20261219130303.mmi.jpg",
     "fingerprintSha1": "cb79de8728153cc9ab6cb92fa65b03c21d952773"
+  },
+  {
+    "earthquakeAt": "2026-12-20T06:45:43.000Z",
+    "latitude": -2.75,
+    "longitude": 122.17,
+    "magnitude": 3.8,
+    "depthInKm": 5,
+    "locationInIndonesian": "Pusat gempa berada di laut 30 km timur Morowali",
+    "feltOnStations": "III Morowali",
+    "bmkgEarthquakeId": "20261220134543",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261220134543.mmi.jpg",
+    "fingerprintSha1": "862a0fc8760df08027d7245370ffc595e33cf42b"
   }
 ]
