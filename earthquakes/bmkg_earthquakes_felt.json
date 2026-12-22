@@ -45511,5 +45511,17 @@
     "bmkgEarthquakeId": "20261220134543",
     "shakeMapUrl": "https://static.bmkg.go.id/20261220134543.mmi.jpg",
     "fingerprintSha1": "862a0fc8760df08027d7245370ffc595e33cf42b"
+  },
+  {
+    "earthquakeAt": "2026-12-22T02:21:26.000Z",
+    "latitude": -2.08,
+    "longitude": 120.68,
+    "magnitude": 3.7,
+    "depthInKm": 4,
+    "locationInIndonesian": "Pusat gempa berada di darat 64 km Timur Laut Luwu utara",
+    "feltOnStations": "II - III Poso",
+    "bmkgEarthquakeId": "20261222092126",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261222092126.mmi.jpg",
+    "fingerprintSha1": "c745355a1c35af8d3bbae8314e82e72c08f9b932"
   }
 ]
