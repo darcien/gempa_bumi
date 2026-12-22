@@ -45523,5 +45523,29 @@
     "bmkgEarthquakeId": "20261222092126",
     "shakeMapUrl": "https://static.bmkg.go.id/20261222092126.mmi.jpg",
     "fingerprintSha1": "c745355a1c35af8d3bbae8314e82e72c08f9b932"
+  },
+  {
+    "earthquakeAt": "2026-12-22T09:30:16.000Z",
+    "latitude": -6.18,
+    "longitude": 104.31,
+    "magnitude": 5.1,
+    "depthInKm": 18,
+    "locationInIndonesian": "Pusat gempa berada di laut 87 km Barat Daya Tanggamus",
+    "feltOnStations": "III Bengkunat, III Pematang Sawah, III Lemong, II - III Liwa, II Semaka",
+    "bmkgEarthquakeId": "20261222163016",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261222163016.mmi.jpg",
+    "fingerprintSha1": "e7ae99a9b27799db0e986eafecc6abbf88b6a04d"
+  },
+  {
+    "earthquakeAt": "2026-12-22T09:11:55.000Z",
+    "latitude": -8.04,
+    "longitude": 107.9,
+    "magnitude": 4.2,
+    "depthInKm": 20,
+    "locationInIndonesian": "Pusat gempa berada di laut 75 km arah Barat Daya Kab. Pangandaran",
+    "feltOnStations": "III Pamarican, III Batu Hiu, II-III Cimerak, II - III Cijulang, II Pangandaran, II Cibereum, II Ciwidey, II Cikadu, II Caringin, II Cikajang, II Cianjur, II Tarogong Selatan, II Mekar Wangi, II Pameungpeuk",
+    "bmkgEarthquakeId": "20261222161155",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261222161155.mmi.jpg",
+    "fingerprintSha1": "2dbb94eb9b1998d5d2593c28a674eb23cae21d21"
   }
 ]
