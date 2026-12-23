@@ -45559,5 +45559,17 @@
     "bmkgEarthquakeId": "20261223055210",
     "shakeMapUrl": "https://static.bmkg.go.id/20261223055210.mmi.jpg",
     "fingerprintSha1": "673fa8c28bb0f0412c4dc3ff507c54ebc3f11a74"
+  },
+  {
+    "earthquakeAt": "2026-12-23T13:28:36.000Z",
+    "latitude": -0.31,
+    "longitude": 100.25,
+    "magnitude": 2.9,
+    "depthInKm": 9,
+    "locationInIndonesian": "Pusat gempa berada di darat 13 km barat Bukittinggi",
+    "feltOnStations": "II Bukittinggi",
+    "bmkgEarthquakeId": "20261223202836",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261223202836.mmi.jpg",
+    "fingerprintSha1": "ae542340509893dd7f937b8288388aa8c88d0ed0"
   }
 ]
