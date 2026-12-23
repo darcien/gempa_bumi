@@ -45547,5 +45547,17 @@
     "bmkgEarthquakeId": "20261222161155",
     "shakeMapUrl": "https://static.bmkg.go.id/20261222161155.mmi.jpg",
     "fingerprintSha1": "2dbb94eb9b1998d5d2593c28a674eb23cae21d21"
+  },
+  {
+    "earthquakeAt": "2026-12-22T22:52:10.000Z",
+    "latitude": -6.83,
+    "longitude": 107.09,
+    "magnitude": 3,
+    "depthInKm": 9,
+    "locationInIndonesian": "Pusat gempa berada di darat 5 km Barat Daya Kab. Cianjur",
+    "feltOnStations": "II - III Warungkondang, II Cilaku, II Cipanas, III Cianjur",
+    "bmkgEarthquakeId": "20261223055210",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261223055210.mmi.jpg",
+    "fingerprintSha1": "673fa8c28bb0f0412c4dc3ff507c54ebc3f11a74"
   }
 ]
