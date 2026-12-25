@@ -16,12 +16,15 @@ The oldest record is earthquake on 2022-12-14.
 ### Erroneous Data
 
 Some earthquake records may contain a `meta.erroneousDataReason` field,
-indicating that the data has known quality issues:
+indicating a known error in BMKG's source data:
 
 - **`FUTURE_EARTHQUAKE`**: The earthquake's timestamp is in the future compared
-  to when the scraper ran. This indicates an error in BMKG's source data, such
-  as inconsistent timestamps between the API response and rendered shakemap
-  image. The timestamp might be off by several minutes to years.
+  to when the scraper ran. The API response and rendered shakemap image might
+  show inconsistent timestamps. The timestamp might be off by several minutes to
+  years.
+- **`WRONG_COORDINATES`**: The earthquake's latitude or longitude does not match
+  the location description. The rendered shakemap image might show the same wrong
+  coordinates. The coordinates are kept as is.
 
 ### Shakemap URL
 

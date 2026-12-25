@@ -1773,7 +1773,10 @@
     "feltOnStations": "III Kabupaten Jayapura",
     "bmkgEarthquakeId": "20230118223523",
     "shakeMapUrl": "https://static.bmkg.go.id/20230118223523.mmi.jpg",
-    "fingerprintSha1": "dc8175ca2aeb0a036d2a28738b969189476b6123"
+    "fingerprintSha1": "dc8175ca2aeb0a036d2a28738b969189476b6123",
+    "meta": {
+      "erroneousDataReason": "WRONG_COORDINATES"
+    }
   },
   {
     "earthquakeAt": "2023-01-18T16:27:52.000Z",

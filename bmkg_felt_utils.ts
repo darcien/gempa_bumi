@@ -275,7 +275,7 @@ export type MergeKey = "fingerprintSha1" | "bmkgEarthquakeId";
 /**
  * Reason for marking earthquake data as erroneous.
  */
-export type ErroneousDataReason = "FUTURE_EARTHQUAKE";
+export type ErroneousDataReason = "FUTURE_EARTHQUAKE" | "WRONG_COORDINATES";
 
 /**
  * Represents a processed earthquake record from BMKG.
