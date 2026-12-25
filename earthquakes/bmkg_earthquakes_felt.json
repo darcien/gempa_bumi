@@ -45571,5 +45571,17 @@
     "bmkgEarthquakeId": "20261223202836",
     "shakeMapUrl": "https://static.bmkg.go.id/20261223202836.mmi.jpg",
     "fingerprintSha1": "ae542340509893dd7f937b8288388aa8c88d0ed0"
+  },
+  {
+    "earthquakeAt": "2026-12-24T14:22:38.000Z",
+    "latitude": -2.28,
+    "longitude": 98.71,
+    "magnitude": 5.4,
+    "depthInKm": 10,
+    "locationInIndonesian": "Pusat gempa berada di laut 99 km BaratDaya Kep-Mentawai",
+    "feltOnStations": "III-IV Siberut Selatan",
+    "bmkgEarthquakeId": "20261224212238",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261224212238.mmi.jpg",
+    "fingerprintSha1": "3a2e276c3d433a08ca969da7389420bb6f9f146c"
   }
 ]
