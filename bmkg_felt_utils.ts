@@ -193,6 +193,24 @@ export const depthSchema = z
   .templateLiteral([z.number(), " km"])
   .pipe(z.transform((str) => parseFloat(str.slice(0, -3))));
 
+// Bounds are wide on purpose, to not flag a real earthquake far from Indonesia.
+function isWrongCoordinates(latitude: number, longitude: number): boolean {
+  return latitude < -25 || latitude > 20 || longitude < 80 || longitude > 160;
+}
+
+function getErroneousDataReason(
+  earthquake: { earthquakeAt: Date; latitude: number; longitude: number },
+  now: Date,
+): ErroneousDataReason | null {
+  if (earthquake.earthquakeAt > now) {
+    return "FUTURE_EARTHQUAKE";
+  }
+  if (isWrongCoordinates(earthquake.latitude, earthquake.longitude)) {
+    return "WRONG_COORDINATES";
+  }
+  return null;
+}
+
 /**
  * Creates a Zod schema for parsing BMKG API responses.
  * The schema validates and transforms the raw API response into typed Earthquake objects.
@@ -242,7 +260,7 @@ export function createBmkgApiResSchema(now: Date = new Date()) {
           feltOnStations: earthquake.Dirasakan,
         };
 
-        const isFutureEarthquake = fresh.earthquakeAt > now;
+        const erroneousDataReason = getErroneousDataReason(fresh, now);
 
         const bmkgEarthquakeId = computeBmkgEarthquakeId(fresh.earthquakeAt);
         const shakeMapUrl = getBmkgShakeMapUrl(bmkgEarthquakeId);
@@ -259,9 +277,7 @@ export function createBmkgApiResSchema(now: Date = new Date()) {
             magnitude: fresh.magnitude,
             depthInKm: fresh.depthInKm,
           }),
-          ...(isFutureEarthquake
-            ? { meta: { erroneousDataReason: "FUTURE_EARTHQUAKE" as const } }
-            : null),
+          ...(erroneousDataReason ? { meta: { erroneousDataReason } } : null),
         } satisfies Earthquake;
       }),
     );

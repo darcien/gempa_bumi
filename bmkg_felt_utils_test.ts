@@ -150,6 +150,32 @@ test("bmkgApiResSchema - no meta flag for past earthquakes", () => {
   assert.deepStrictEqual(firstEarthquake.meta, undefined);
 });
 
+test("bmkgApiResSchema - handle wrong coordinates with meta flag", () => {
+  const parseReason = (coordinates: string, now: string) => {
+    const input = structuredClone(feltSample);
+    input.Infogempa.gempa[0].Coordinates = coordinates;
+    const [earthquake] = createBmkgApiResSchema(new Date(now)).parse(input);
+    return earthquake.meta?.erroneousDataReason;
+  };
+  const past = "2025-12-26T00:00:00Z";
+
+  // Longitude with the wrong decimal point, and swapped coordinates
+  for (const coordinates of ["-2.25,1.39", "-2.25,13.9", "139.67,-2.25"]) {
+    assert.deepStrictEqual(parseReason(coordinates, past), "WRONG_COORDINATES");
+  }
+
+  // Real earthquakes at the edge of the stored data
+  for (const coordinates of ["8.53,126.59", "2.5,92.84", "-4.25,143.07"]) {
+    assert.deepStrictEqual(parseReason(coordinates, past), undefined);
+  }
+
+  // Future earthquake has priority
+  assert.deepStrictEqual(
+    parseReason("-2.25,1.39", "2025-12-01T00:00:00Z"),
+    "FUTURE_EARTHQUAKE",
+  );
+});
+
 test("bmkgApiResSchema - fingerprint SHA1 is consistent", () => {
   const fixedNow = new Date("2025-12-25T00:00:00Z");
   const schema = createBmkgApiResSchema(fixedNow);

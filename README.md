@@ -22,8 +22,8 @@ indicating a known error in BMKG's source data:
   to when the scraper ran. The API response and rendered shakemap image might
   show inconsistent timestamps. The timestamp might be off by several minutes to
   years.
-- **`WRONG_COORDINATES`**: The earthquake's latitude or longitude does not match
-  the location description. The rendered shakemap image might show the same wrong
+- **`WRONG_COORDINATES`**: The earthquake's latitude or longitude is far outside
+  the Indonesia region. The rendered shakemap image might show the same wrong
   coordinates. The coordinates are kept as is.
 
 ### Shakemap URL
