@@ -45610,5 +45610,17 @@
     "bmkgEarthquakeId": "20261227110309",
     "shakeMapUrl": "https://static.bmkg.go.id/20261227110309.mmi.jpg",
     "fingerprintSha1": "486d2dbe24fd4c6557ac2ec8ef6290a54f8776c2"
+  },
+  {
+    "earthquakeAt": "2026-12-27T11:05:35.000Z",
+    "latitude": -9.69,
+    "longitude": 114.8,
+    "magnitude": 4.4,
+    "depthInKm": 10,
+    "locationInIndonesian": "Pusat gempa berada di laut 110 km Barat Daya Kuta Selatan",
+    "feltOnStations": "II Kuta Selatan",
+    "bmkgEarthquakeId": "20261227180535",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261227180535.mmi.jpg",
+    "fingerprintSha1": "c50434b591aca8034937030ef177f7103e752b85"
   }
 ]
