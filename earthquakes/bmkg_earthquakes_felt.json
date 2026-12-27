@@ -45598,5 +45598,17 @@
     "bmkgEarthquakeId": "20261226045221",
     "shakeMapUrl": "https://static.bmkg.go.id/20261226045221.mmi.jpg",
     "fingerprintSha1": "a9d54514a9cfc2d85331f083279b7b16c8f16261"
+  },
+  {
+    "earthquakeAt": "2026-12-27T04:03:09.000Z",
+    "latitude": -3.12,
+    "longitude": 127.17,
+    "magnitude": 5.2,
+    "depthInKm": 10,
+    "locationInIndonesian": "Pusat gempa berada di laut 17 km Timur Laut Buru",
+    "feltOnStations": "IV Namlea",
+    "bmkgEarthquakeId": "20261227110309",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261227110309.mmi.jpg",
+    "fingerprintSha1": "486d2dbe24fd4c6557ac2ec8ef6290a54f8776c2"
   }
 ]
