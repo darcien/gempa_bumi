@@ -45634,5 +45634,17 @@
     "bmkgEarthquakeId": "20261228034832",
     "shakeMapUrl": "https://static.bmkg.go.id/20261228034832.mmi.jpg",
     "fingerprintSha1": "411a3748ea2fc8b0a0ba6ddff391d7e45a835b65"
+  },
+  {
+    "earthquakeAt": "2026-12-28T18:45:30.000Z",
+    "latitude": 0.57,
+    "longitude": 126.82,
+    "magnitude": 4.7,
+    "depthInKm": 14,
+    "locationInIndonesian": "Pusat gempa berada di laut 65 km barat Ternate",
+    "feltOnStations": "III Ternate, III Tidore",
+    "bmkgEarthquakeId": "20261229014530",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261229014530.mmi.jpg",
+    "fingerprintSha1": "c0ce4f9f146407312a63a8b8a07a119af49f3182"
   }
 ]
