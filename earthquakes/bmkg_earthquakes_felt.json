@@ -45646,5 +45646,17 @@
     "bmkgEarthquakeId": "20261229014530",
     "shakeMapUrl": "https://static.bmkg.go.id/20261229014530.mmi.jpg",
     "fingerprintSha1": "c0ce4f9f146407312a63a8b8a07a119af49f3182"
+  },
+  {
+    "earthquakeAt": "2026-12-29T05:08:13.000Z",
+    "latitude": 0.91,
+    "longitude": 117.96,
+    "magnitude": 3.4,
+    "depthInKm": 11,
+    "locationInIndonesian": "Pusat gempa berada di darat 102 km Timur Laut Bontang",
+    "feltOnStations": "II - III Sangkulirang, Kutai Timur",
+    "bmkgEarthquakeId": "20261229120813",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261229120813.mmi.jpg",
+    "fingerprintSha1": "8d4dd00f2c0b9e272154dbba5635ee2c654ecae8"
   }
 ]
