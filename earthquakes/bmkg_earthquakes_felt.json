@@ -45658,5 +45658,17 @@
     "bmkgEarthquakeId": "20261229120813",
     "shakeMapUrl": "https://static.bmkg.go.id/20261229120813.mmi.jpg",
     "fingerprintSha1": "8d4dd00f2c0b9e272154dbba5635ee2c654ecae8"
+  },
+  {
+    "earthquakeAt": "2026-12-29T16:36:38.000Z",
+    "latitude": -8.04,
+    "longitude": 107.85,
+    "magnitude": 4.5,
+    "depthInKm": 22,
+    "locationInIndonesian": "Pusat gempa berada di laut 80 km barat daya Kab. Pangandaran",
+    "feltOnStations": "III Pangandaran",
+    "bmkgEarthquakeId": "20261229233638",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261229233638.mmi.jpg",
+    "fingerprintSha1": "bdb7bee9346d33985dec4fbd25030555b240148f"
   }
 ]
