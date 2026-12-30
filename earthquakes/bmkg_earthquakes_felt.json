@@ -45670,5 +45670,17 @@
     "bmkgEarthquakeId": "20261229233638",
     "shakeMapUrl": "https://static.bmkg.go.id/20261229233638.mmi.jpg",
     "fingerprintSha1": "bdb7bee9346d33985dec4fbd25030555b240148f"
+  },
+  {
+    "earthquakeAt": "2026-12-30T06:05:47.000Z",
+    "latitude": -7.63,
+    "longitude": 114.1,
+    "magnitude": 4.6,
+    "depthInKm": 20,
+    "locationInIndonesian": "Pusat gempa berada di laut 15 km timur laut Situbondo",
+    "feltOnStations": "IV Situbondo, III Probolinggo, III Sumenep, III Denpasar",
+    "bmkgEarthquakeId": "20261230130547",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261230130547.mmi.jpg",
+    "fingerprintSha1": "a9279540b6824ed6a5ea8823dc95e65efa97379c"
   }
 ]
