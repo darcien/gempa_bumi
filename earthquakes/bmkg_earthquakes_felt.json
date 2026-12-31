@@ -45682,5 +45682,29 @@
     "bmkgEarthquakeId": "20261230130547",
     "shakeMapUrl": "https://static.bmkg.go.id/20261230130547.mmi.jpg",
     "fingerprintSha1": "a9279540b6824ed6a5ea8823dc95e65efa97379c"
+  },
+  {
+    "earthquakeAt": "2026-12-31T02:16:57.000Z",
+    "latitude": -9.69,
+    "longitude": 111.77,
+    "magnitude": 6.8,
+    "depthInKm": 10,
+    "locationInIndonesian": "Pusat gempa berada di laut 178 km Tenggara Trenggalek",
+    "feltOnStations": "IV Blitar, IV Malang, IV Madiun, III-IV Nganjuk, III-IV Tulungagung, III-IV Trenggalek, III-IV Pacitan, III-IV Ngawi, III-IV Jember, III Banyuwangi, III Sleman, III Bantul, III Kota Denpasar, III Kuta, III Kuta Selatan, III Kab. Gianyar, III Karangasem, II-III Wonosobo, II-III Purbalingga, II-III Cilacap, II-III Purwokerto, II-III Banjarnegara, II-III Temanggung, II-III Wonogiri",
+    "bmkgEarthquakeId": "20261231091657",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261231091657.mmi.jpg",
+    "fingerprintSha1": "30007250df08c811d8c3ecc0bf630c86612c8431"
+  },
+  {
+    "earthquakeAt": "2026-12-31T01:56:40.000Z",
+    "latitude": -7.93,
+    "longitude": 110.5,
+    "magnitude": 3.3,
+    "depthInKm": 14,
+    "locationInIndonesian": "Pusat gempa berada di darat 14 km barat laut Gunungkidul",
+    "feltOnStations": "II Bantul",
+    "bmkgEarthquakeId": "20261231085640",
+    "shakeMapUrl": "https://static.bmkg.go.id/20261231085640.mmi.jpg",
+    "fingerprintSha1": "80acfca5fa49dfd45c3b10d6f9b0e5a4d2ed6117"
   }
 ]
